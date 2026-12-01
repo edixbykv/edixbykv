@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<defs>
+<linearGradient id="kvvoapp-g" x1="8" y1="56" x2="56" y2="8" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#155E75"/><stop offset="0.5" stop-color="#0E7490"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+</defs>
+<path d="M20 7H44A14 14 0 0 1 58 21V33A14 14 0 0 1 44 47H27L13.5 57.5L15.6 46.2A14 14 0 0 1 6 33V21A14 14 0 0 1 20 7Z" fill="url(#kvvoapp-g)"/>
+<g stroke="#FFFFFF" stroke-width="4" stroke-linecap="round">
+<line x1="19" y1="23.5" x2="19" y2="30.5"/><line x1="25.5" y1="18" x2="25.5" y2="36"/><line x1="32" y1="13.5" x2="32" y2="40.5"/><line x1="38.5" y1="19.5" x2="38.5" y2="34.5"/><line x1="45" y1="24" x2="45" y2="30"/>
+</g>
+</svg>
