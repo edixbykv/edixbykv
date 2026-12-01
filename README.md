@@ -11,6 +11,14 @@ I also run [KVAI Solutions](https://www.kvai.in), where I build our own apps for
 
 ## KVai Apps
 
+### For Learning And Business
+
+| | App | What It Does |
+| :---: | :--- | :--- |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/apps/skillworks-dark.svg" /><img src="assets/apps/skillworks.svg" width="40" alt="" /></picture> | **[KVAI Skillworks](https://learn.kvai.in)**<br /><sub>learn.kvai.in</sub> | Online courses in computer, coding, design, Tally and spoken English, in Hindi and English, with a certificate. |
+| <img src="assets/apps/24studio.svg" width="40" alt="" /> | **[24Studio](https://studio.kvai.in)**<br /><sub>studio.kvai.in</sub> | Private galleries, selfie photo search, albums and GST invoices for photographers and studios. |
+| <img src="assets/apps/templates.svg" width="40" alt="" /> | **[KVai Templates](https://templates.kvai.in)**<br /><sub>templates.kvai.in</sub> | Ready-made Excel templates, source code and eBooks. Buy once and download at once. |
+
 ### For Everyone
 
 | | App | What It Does |
@@ -22,7 +30,7 @@ I also run [KVAI Solutions](https://www.kvai.in), where I build our own apps for
 | <img src="assets/apps/kvai-bio.svg" width="40" alt="" /> | **[KVAI Bio](https://bio.kvai.in)**<br /><sub>bio.kvai.in</sub> | One page for all your links. Pick a theme, add WhatsApp and social icons and share one address. |
 | <img src="assets/apps/kvai-cutout.svg" width="40" alt="" /> | **[KVAI Cutout](https://bg.kvai.in)**<br /><sub>bg.kvai.in</sub> | Removes the background from any photo in Full HD. The photo is cut out in your browser and never leaves your device. |
 | <img src="assets/apps/kvai-voices.svg" width="40" alt="" /> | **[KVAI Voices](https://voices.kvai.in)**<br /><sub>voices.kvai.in</sub> | Hindi, Hinglish and English text to speech with 10 Indian voices. Download MP3 with subtitles. |
-| <img src="assets/apps/resumeiq.png" width="40" alt="" /> | **[ResumeIQ](https://resume.kvai.in)**<br /><sub>resume.kvai.in</sub> | Free ATS score, job match and a recruiter's view of your resume. There is an Android app too. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/apps/resumeiq-dark.png" /><img src="assets/apps/resumeiq.png" width="44" alt="" /></picture> | **[ResumeIQ](https://resume.kvai.in)**<br /><sub>resume.kvai.in</sub> | Free ATS score, job match and a recruiter's view of your resume. There is an Android app too. |
 
 ### Windows Software
 
@@ -30,14 +38,6 @@ I also run [KVAI Solutions](https://www.kvai.in), where I build our own apps for
 | :---: | :--- | :--- |
 | <img src="assets/apps/zenc.png" width="40" alt="" /> | **[ZENC Media Player](https://zenc.kvai.in)**<br /><sub>zenc.kvai.in</sub> | Plays 4K and HEVC video smoothly and opens almost every file. A video that will not play goes to its Repair Centre. |
 | <img src="assets/apps/kvart.svg" width="40" alt="" /> | **[KVart](https://kvart.kvai.in)**<br /><sub>kvart.kvai.in</sub> | Thirteen free desktop apps for photos, video, sound, documents and design in one small download. |
-
-### For Business And Learning
-
-| | App | What It Does |
-| :---: | :--- | :--- |
-| <img src="assets/apps/24studio.svg" width="40" alt="" /> | **[24Studio](https://studio.kvai.in)**<br /><sub>studio.kvai.in</sub> | Private galleries, selfie photo search, albums and GST invoices for photographers and studios. |
-| <img src="assets/apps/templates.svg" width="40" alt="" /> | **[KVai Templates](https://templates.kvai.in)**<br /><sub>templates.kvai.in</sub> | Ready-made Excel templates, source code and eBooks. Buy once and download at once. |
-| <img src="assets/apps/kvai-lms.svg" width="40" alt="" /> | **[KVAI Skillworks](https://learn.kvai.in)**<br /><sub>learn.kvai.in</sub> | Online courses in computer, coding, design, Tally and spoken English, in Hindi and English, with a certificate. |
 
 ## Tech I Work With
 
