@@ -33,14 +33,14 @@ function grid(t) {
 
 function banner(t) {
   const font = "'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif";
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-label="edixbykv. Full-Stack Developer. Java, Spring Boot, Next.js, C# and .NET. Building KVAI Solutions apps for India.">
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-label="edixbykv. Full Stack Developer. C# and .NET, React, Angular and Next.js, Node.js. Building apps for Indian users and businesses on kvai.in.">
 <rect width="1280" height="300" fill="${t.bg}"/>
 <rect x="0.5" y="0.5" width="1279" height="299" fill="none" stroke="${t.line}"/>
 <g font-family="${font}">
 <text x="64" y="86" font-size="20" font-weight="700" fill="${t.tag}" letter-spacing="3">EDIXBYKV</text>
-<text x="62" y="152" font-size="58" font-weight="800" fill="${t.text}" letter-spacing="-1.5">Full-Stack Developer</text>
-<text x="64" y="196" font-size="22" fill="${t.muted}">Java and Spring Boot. Next.js and React. C# and .NET.</text>
-<text x="64" y="236" font-size="22" fill="${t.muted}">Building <tspan fill="${t.text}" font-weight="700">KVAI Solutions</tspan> apps for India.</text>
+<text x="62" y="152" font-size="58" font-weight="800" fill="${t.text}" letter-spacing="-1.5">Full Stack Developer</text>
+<text x="64" y="196" font-size="22" fill="${t.muted}">C# and .NET. React, Angular and Next.js. Node.js.</text>
+<text x="64" y="236" font-size="22" fill="${t.muted}">Building apps for Indian users and businesses on <tspan fill="${t.text}" font-weight="700">kvai.in</tspan>.</text>
 </g>
 ${grid(t)}
 </svg>

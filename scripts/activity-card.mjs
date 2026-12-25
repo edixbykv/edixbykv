@@ -13,14 +13,19 @@ const TOKEN = process.env.GITHUB_TOKEN;
 if (!TOKEN) throw new Error("GITHUB_TOKEN is not set");
 
 // Dates are worked out in India time so the card agrees with the day it is here.
-const istNow = new Date(Date.now() + 5.5 * 3600 * 1000);
+// CARD_NOW (an ISO date and time) is only for trying the card on another day.
+const now = process.env.CARD_NOW ? new Date(process.env.CARD_NOW) : new Date();
+const istNow = new Date(now.getTime() + 5.5 * 3600 * 1000);
 const year = istNow.getUTCFullYear();
 const today = istNow.toISOString().slice(0, 10);
 
-const query = `query($login: String!, $from: DateTime!, $to: DateTime!) {
+const query = `query($login: String!, $from: DateTime!, $to: DateTime!, $lastFrom: DateTime!, $lastTo: DateTime!) {
   user(login: $login) {
     contributionsCollection(from: $from, to: $to) {
       contributionCalendar { totalContributions weeks { contributionDays { date contributionCount } } }
+    }
+    lastYear: contributionsCollection(from: $lastFrom, to: $lastTo) {
+      contributionCalendar { totalContributions }
     }
   }
 }`;
@@ -28,7 +33,16 @@ const query = `query($login: String!, $from: DateTime!, $to: DateTime!) {
 const res = await fetch("https://api.github.com/graphql", {
   method: "POST",
   headers: { Authorization: `bearer ${TOKEN}`, "Content-Type": "application/json", "User-Agent": "profile-card" },
-  body: JSON.stringify({ query, variables: { login: LOGIN, from: `${year}-01-01T00:00:00Z`, to: new Date().toISOString() } }),
+  body: JSON.stringify({
+    query,
+    variables: {
+      login: LOGIN,
+      from: `${year}-01-01T00:00:00Z`,
+      to: now.toISOString(),
+      lastFrom: `${year - 1}-01-01T00:00:00Z`,
+      lastTo: `${year - 1}-12-31T23:59:59Z`,
+    },
+  }),
 });
 const json = await res.json();
 if (!res.ok || json.errors) throw new Error(`GitHub said: ${JSON.stringify(json.errors || json)}`);
@@ -40,6 +54,10 @@ const days = cal.weeks
   .sort((a, b) => a.date.localeCompare(b.date));
 
 const total = cal.totalContributions;
+// Early in a new year the card would show a small number, so the year before stays on it
+// until this year has passed it.
+const lastTotal = json.data.user.lastYear.contributionCalendar.totalContributions;
+const showLast = lastTotal > total;
 const months = Array(12).fill(0);
 for (const d of days) months[Number(d.date.slice(5, 7)) - 1] += d.contributionCount;
 
@@ -102,7 +120,7 @@ function card(t) {
 <rect x="30" y="30" width="4" height="16" fill="${t.accent}"/>
 <text x="42" y="43" font-size="14" font-weight="600" fill="${t.muted}">Contributions In ${year}</text>
 <text x="28" y="112" font-size="58" font-weight="800" fill="${t.text}" letter-spacing="-1">${num(total)}</text>
-<text x="32" y="140" font-size="13" fill="${t.muted}">on ${activeDays} active ${dayWord(activeDays).toLowerCase()} so far</text>
+<text x="32" y="140" font-size="13" fill="${t.muted}">on ${activeDays} active ${dayWord(activeDays).toLowerCase()} so far${showLast ? `, ${num(lastTotal)} in ${year - 1}` : ""}</text>
 ${stat(32, "Current Streak", `${current} ${dayWord(current)}`)}
 ${stat(152, "Longest Streak", `${longest} ${dayWord(longest)}`)}
 ${stat(272, "Best Day", best.contributionCount ? `${best.contributionCount}` : "0")}
@@ -118,4 +136,4 @@ ${bars}
 mkdirSync(OUT, { recursive: true });
 writeFileSync(join(OUT, "activity.svg"), card(THEMES.light));
 writeFileSync(join(OUT, "activity-dark.svg"), card(THEMES.dark));
-console.log(`total ${total}, current ${current}, longest ${longest}, best ${best.contributionCount} on ${best.date}`);
+console.log(`last year ${lastTotal}, total ${total}, current ${current}, longest ${longest}, best ${best.contributionCount} on ${best.date}`);
