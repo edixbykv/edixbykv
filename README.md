@@ -11,15 +11,6 @@ I work with C# and .NET for Windows software, React, Angular and Next.js on the 
 
 I build and maintain my own apps under [kvai.in](https://www.kvai.in) too. Each one is live on its own subdomain. Open any of them and try it.
 
-## Experience
-
-| Years | Role | Work |
-| :--- | :--- | :--- |
-| Jan 2026 to now | **Development Manager**<br /><sub>Data Engineers, Delhi NCR</sub> | Windows and web products for secure data erasure, data recovery and video forensics: [Data Sanitization Pro](https://datasanitizationpro.com), [Data Recovery Pro](https://datarecoverix.com), [Mobile Sanitization Pro](https://mobile.datasanitizationpro.com), [MobiRecover Pro](https://mobile.datarecoverix.com), [CCTV Forensics Pro](https://cctvpro.dfrti.com) and the [DFRTI](https://dfrti.com) learning platform. |
-| Jan 2021 to Jan 2026 | **Technical Lead, Software And Digital Media**<br /><sub>FFSC, Noida</sub> | Member Management System, CRM, internal applications and programme portals for the Furniture & Fittings Skill Council, a sector skill council under Skill India / NSDC. |
-
-B.Tech in Computer Science & Engineering, Dr. A.P.J. Abdul Kalam Technical University (AKTU), 2017 to 2021.
-
 ## KVai Apps
 
 ### For Learning And Business
